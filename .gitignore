@@ -2,6 +2,10 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 chroma_db/
+/data/plots.csv
+/models/
+/data/movie_embeddings.npz
+/data/evaluation_e5_small.npz
 .env
 .aws/
 .codex/
