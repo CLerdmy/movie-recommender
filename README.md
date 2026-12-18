@@ -15,7 +15,7 @@
 2. [Векторизация и ChromaDB](notebooks/02_chroma.ipynb) — при каждом полном запуске расчёт векторов на CPU и запись коллекции `movies_e5_150` в папку `chroma_db/`.
 3. [Семантический поиск](notebooks/03_search.ipynb) — пример одного запроса без фильтра.
 4. [Фильтры](notebooks/04_filters.ipynb) — пример поиска драм после 2000 года.
-5. [Тестирование и оценка](notebooks/05_evaluation.ipynb) — пять запросов, запись 25 рекомендаций в [ranking.csv](data/ranking.csv), проверка фильтров и расчёт Precision@5 по [разметке](data/relevance.csv).
+5. [Тестирование и оценка](notebooks/05_evaluation.ipynb) — пять запросов без фильтров, запись 25 рекомендаций в [ranking.csv](data/ranking.csv) и расчёт Precision@5 по [разметке](data/relevance.csv).
 
 После создания базы ноутбуки 03, 04 и 05 можно запускать независимо. Для оценки нужны модель, сохранённая база и `data/relevance.csv`. Файл `ranking.csv` создаётся заново при каждом запуске оценки.
 
