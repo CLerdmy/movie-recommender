@@ -12,3 +12,5 @@ chroma_db/
 .agents/
 
 .devcontainer/
+
+/data/sample.csv
